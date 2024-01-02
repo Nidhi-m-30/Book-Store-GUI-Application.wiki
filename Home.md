@@ -34,10 +34,6 @@ Error Handling: Implement robust error handling mechanisms for file operations a
 Code Modularity: Use functions and modular code for better readability and maintainability.
 Git Workflow: Follow Git best practices for version control and collaboration.
 
-Sample outputs:
-![](file:///Users/nidhimodi/Desktop/Screenshot%202024-01-01%20at%209.39.33%E2%80%AFPM.png)
-file:///Users/nidhimodi/Desktop/Screenshot%202024-01-01%20at%209.39.40%E2%80%AFPM.png
-
 Future Improvements
 Incorporate database integration (e.g., SQLite) for efficient data management.
 Enhance the UI/UX design for a more user-friendly experience.
